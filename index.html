@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World! 🌍</h1>
+        <div class="weather-card">
+            <h2>Weather in Alpharetta, GA (30005)</h2>
+            <div id="loading" class="loading">Loading weather data...</div>
+            <div id="weather-info" class="weather-info" style="display: none;">
+                <div class="temperature">
+                    <span id="temp">--</span>°F
+                </div>
+                <div class="description">
+                    <span id="description">--</span>
+                </div>
+                <div class="details">
+                    <div class="detail-item">
+                        <span class="label">Feels like:</span>
+                        <span id="feels-like">--</span>°F
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Humidity:</span>
+                        <span id="humidity">--</span>%
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Wind:</span>
+                        <span id="wind">--</span> mph
+                    </div>
+                </div>
+            </div>
+            <div id="error" class="error" style="display: none;">
+                Unable to load weather data. Please try again later.
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
